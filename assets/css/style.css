@@ -367,6 +367,15 @@ p,
   opacity: 1;
 }
 
+/* Specific overrides for Aerial Masterpieces section on index.html */
+#gallery .gallery-item:hover img {
+  transform: none;
+}
+
+#gallery .gallery-item-overlay {
+  opacity: 1;
+}
+
 /* Timeline Layout (How It Works) */
 .timeline-container {
   position: relative;

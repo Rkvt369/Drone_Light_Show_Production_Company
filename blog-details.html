@@ -1,22 +1,25 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>How RTK GPS Enhances Drone Light Shows | AeroGlow Insights</title>
-  <meta name="description" content="Technical deep dive into RTK positioning and navigation systems in autonomous swarming displays.">
+  <meta name="description"
+    content="Technical deep dive into RTK positioning and navigation systems in autonomous swarming displays.">
   <link rel="icon" type="image/png" href="assets/images/drone_logo.png">
-  
+
   <!-- Bootstrap 5 CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
   <!-- Bootstrap Icons -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  
+
   <!-- Custom Style Sheets -->
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/dark-mode.css">
   <link rel="stylesheet" href="assets/css/rtl.css">
 </head>
+
 <body class="dark-theme">
 
   <!-- Header / Navigation Menu -->
@@ -24,17 +27,21 @@
     <nav class="navbar navbar-expand-xl navbar-custom fixed-top">
       <div class="container">
         <a class="navbar-brand d-flex align-items-center" href="index.html" id="navLogo">
-          <span class="fs-4 fw-bold text-white"><img src="assets/images/drone_logo.png" alt="AeroGlow Logo" class="me-2">AERO<span class="text-info">GLOW</span></span>
+          <span class="fs-4 fw-bold text-white"><img src="assets/images/drone_logo.png" alt="AeroGlow Logo"
+              class="me-2">AERO<span class="text-info">GLOW</span></span>
         </a>
-        
-        <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+
+        <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
           <i class="bi bi-list fs-1"></i>
         </button>
-        
-        <div class="offcanvas offcanvas-end bg-dark" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+
+        <div class="offcanvas offcanvas-end bg-dark" tabindex="-1" id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel">
           <div class="offcanvas-header border-bottom border-secondary">
             <h5 class="offcanvas-title text-white" id="offcanvasNavbarLabel"></h5>
-            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+              aria-label="Close"></button>
           </div>
           <div class="offcanvas-body">
             <ul class="navbar-nav mx-auto mb-2 mb-lg-0 align-items-xl-center">
@@ -46,12 +53,12 @@
               <li class="nav-item"><a class="nav-link nav-link-custom px-3" href="gallery.html">Gallery</a></li>
               <li class="nav-item"><a class="nav-link nav-link-custom px-3" href="contact.html">Contact</a></li>
             </ul>
-            
+
             <div class="d-flex align-items-center gap-2 flex-wrap">
               <button class="nav-toggle-btn rtl-toggle" id="rtlBtn" aria-label="Toggle RTL">RTL</button>
               <button class="nav-toggle-btn theme-toggle" id="themeBtn" aria-label="Toggle Theme"></button>
               <a href="login.html" class="btn btn-secondary-custom py-2 px-3" id="loginNav">Login</a>
-              
+
             </div>
           </div>
         </div>
@@ -69,7 +76,7 @@
           <div class="col-lg-8">
             <span class="badge bg-info text-dark mb-3 px-3 py-2 text-uppercase fw-bold">Technology Deep-Dive</span>
             <h1 class="h2 mb-3 text-white">How RTK GPS Positioning Enhances Flight Resolution</h1>
-            
+
             <div class="d-flex align-items-center gap-3 mb-5">
               <i class="bi bi-person-circle fs-3 text-secondary"></i>
               <div>
@@ -78,28 +85,40 @@
               </div>
             </div>
 
-            <img src="assets/images/gallery_1.jpg" class="img-fluid rounded mb-5 w-100" alt="Drone navigation tech diagram">
-            
+            <img src="assets/images/blog1.jfif" class="img-fluid rounded mb-5 w-100"
+              alt="Drone navigation tech diagram">
+
             <p class="lead text-secondary mb-4">
-              Standard commercial GPS systems offer a positioning accuracy of roughly 2 to 5 meters. While adequate for high-altitude single drone photography, this margin is far too dangerous for complex swarming formations, where drones fly as close as 1.2 meters from each other.
+              Standard commercial GPS systems offer a positioning accuracy of roughly 2 to 5 meters. While adequate for
+              high-altitude single drone photography, this margin is far too dangerous for complex swarming formations,
+              where drones fly as close as 1.2 meters from each other.
             </p>
-            
+
             <h2 class="h4 text-white mt-5 mb-3">Understanding RTK (Real-Time Kinematic)</h2>
             <p class="text-secondary mb-4">
-              RTK technology solves this limitation by introducing a local reference base station on the ground. This base station receives the same satellite signals as the drone fleet in the air. Since the base station's position on Earth is fixed and precisely calculated beforehand, it computes carrier-phase measurements in real-time, sending error correction telemetry directly to the drone fleet via localized radio bands.
+              RTK technology solves this limitation by introducing a local reference base station on the ground. This
+              base station receives the same satellite signals as the drone fleet in the air. Since the base station's
+              position on Earth is fixed and precisely calculated beforehand, it computes carrier-phase measurements in
+              real-time, sending error correction telemetry directly to the drone fleet via localized radio bands.
             </p>
 
             <blockquote class="blockquote glass-card my-5 p-4 border-start border-info border-3 text-start">
-              <p class="text-secondary fs-5 italic">"By employing multi-constellation RTK correction data, our drone systems achieve horizontal precision of under 2 centimeters, allowing for razor-sharp text and intricate 3D animations."</p>
+              <p class="text-secondary fs-5 italic">"By employing multi-constellation RTK correction data, our drone
+                systems achieve horizontal precision of under 2 centimeters, allowing for razor-sharp text and intricate
+                3D animations."</p>
             </blockquote>
 
             <h2 class="h4 text-white mt-5 mb-3">Safety Implications</h2>
             <p class="text-secondary mb-4">
-              Aside from artistic precision, centimeter-level coordinate tracking serves as a foundation for flight safety. In the event of sudden atmospheric wind changes, the onboard autopilot corrects drift instantly, avoiding neighboring flight paths. If the RTK link drops, the system instantly switches back to standard GNSS, increasing drone separation automatically.
+              Aside from artistic precision, centimeter-level coordinate tracking serves as a foundation for flight
+              safety. In the event of sudden atmospheric wind changes, the onboard autopilot corrects drift instantly,
+              avoiding neighboring flight paths. If the RTK link drops, the system instantly switches back to standard
+              GNSS, increasing drone separation automatically.
             </p>
-            
+
             <div class="mt-5 border-top border-secondary pt-4 text-center">
-              <a href="blog.html" class="btn btn-secondary-custom"><i class="bi bi-arrow-left me-2"></i> Back to Blog list</a>
+              <a href="blog.html" class="btn btn-secondary-custom"><i class="bi bi-arrow-left me-2"></i> Back to Blog
+                list</a>
             </div>
           </div>
         </div>
@@ -170,4 +189,5 @@
   <!-- Custom JS Application Logic -->
   <script src="assets/js/main.js"></script>
 </body>
+
 </html>

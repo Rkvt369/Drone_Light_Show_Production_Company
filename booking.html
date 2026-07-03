@@ -1,22 +1,25 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Book a Show | AeroGlow Drone Light Shows</title>
-  <meta name="description" content="Calculate drone show cost and check date availability for your next brand event or municipal festival.">
-  <link rel="icon" type="image/png" href="assets/images/drone_logo.png">
-  
+  <meta name="description"
+    content="Calculate drone show cost and check date availability for your next brand event or municipal festival.">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+
   <!-- Bootstrap 5 CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
   <!-- Bootstrap Icons -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  
+
   <!-- Custom Style Sheets -->
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/dark-mode.css">
   <link rel="stylesheet" href="assets/css/rtl.css">
 </head>
+
 <body class="dark-theme">
 
   <!-- Header / Navigation Menu -->
@@ -24,17 +27,21 @@
     <nav class="navbar navbar-expand-xl navbar-custom fixed-top">
       <div class="container">
         <a class="navbar-brand d-flex align-items-center" href="index.html" id="navLogo">
-          <span class="fs-4 fw-bold text-white"><img src="assets/images/drone_logo.png" alt="AeroGlow Logo" class="me-2">AERO<span class="text-info">GLOW</span></span>
+          <span class="fs-4 fw-bold text-white"><img src="assets/images/logo.png" alt="AeroGlow Logo"
+              class="me-2">AERO<span class="text-info">GLOW</span></span>
         </a>
-        
-        <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+
+        <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
           <i class="bi bi-list fs-1"></i>
         </button>
-        
-        <div class="offcanvas offcanvas-end bg-dark" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+
+        <div class="offcanvas offcanvas-end bg-dark" tabindex="-1" id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel">
           <div class="offcanvas-header border-bottom border-secondary">
             <h5 class="offcanvas-title text-white" id="offcanvasNavbarLabel"></h5>
-            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+              aria-label="Close"></button>
           </div>
           <div class="offcanvas-body">
             <ul class="navbar-nav mx-auto mb-2 mb-lg-0 align-items-xl-center">
@@ -46,12 +53,12 @@
               <li class="nav-item"><a class="nav-link nav-link-custom px-3" href="gallery.html">Gallery</a></li>
               <li class="nav-item"><a class="nav-link nav-link-custom px-3" href="contact.html">Contact</a></li>
             </ul>
-            
+
             <div class="d-flex align-items-center gap-2 flex-wrap">
               <button class="nav-toggle-btn rtl-toggle" id="rtlBtn" aria-label="Toggle RTL">RTL</button>
               <button class="nav-toggle-btn theme-toggle" id="themeBtn" aria-label="Toggle Theme"></button>
               <a href="login.html" class="btn btn-secondary-custom py-2 px-3" id="loginNav">Login</a>
-              
+
             </div>
           </div>
         </div>
@@ -67,7 +74,8 @@
     <section class="py-5 text-center position-relative aurora-bg inner-hero hero-booking">
       <div class="container py-5">
         <h1 class="mb-3 text-white">Book Your Performance</h1>
-        <p class="lead text-secondary max-width-600 mx-auto">Use our interactive tool below to calculate a project cost estimate and submit a scheduling review.</p>
+        <p class="lead text-secondary max-width-600 mx-auto">Use our interactive tool below to calculate a project cost
+          estimate and submit a scheduling review.</p>
       </div>
     </section>
 
@@ -123,15 +131,18 @@
           <!-- Availability Scheduler Form -->
           <div class="col-lg-5">
             <div class="glass-card">
-              <h2 class="h4 text-white mb-4"><i class="bi bi-calendar-check text-info me-2"></i> Date Availability Request</h2>
+              <h2 class="h4 text-white mb-4"><i class="bi bi-calendar-check text-info me-2"></i> Date Availability
+                Request</h2>
               <form class="needs-validation-custom" novalidate id="bookingRequestForm">
                 <div class="mb-3">
                   <label for="bookName" class="form-label text-white">Contact Name</label>
-                  <input type="text" class="form-control form-control-custom" id="bookName" required placeholder="John Smith">
+                  <input type="text" class="form-control form-control-custom" id="bookName" required
+                    placeholder="John Smith">
                 </div>
                 <div class="mb-3">
                   <label for="bookEmail" class="form-label text-white">Email Address</label>
-                  <input type="email" class="form-control form-control-custom" id="bookEmail" required placeholder="john@domain.com">
+                  <input type="email" class="form-control form-control-custom" id="bookEmail" required
+                    placeholder="john@domain.com">
                 </div>
                 <div class="mb-3">
                   <label for="bookDate" class="form-label text-white">Desired Event Date</label>
@@ -139,7 +150,8 @@
                 </div>
                 <div class="mb-4">
                   <label for="bookLoc" class="form-label text-white">Event Venue / City</label>
-                  <input type="text" class="form-control form-control-custom" id="bookLoc" required placeholder="Waterfront park, Seattle">
+                  <input type="text" class="form-control form-control-custom" id="bookLoc" required
+                    placeholder="Waterfront park, Seattle">
                 </div>
                 <button type="submit" class="btn btn-primary-custom w-100">Check Date & Submit Estimations</button>
               </form>
@@ -156,7 +168,7 @@
     <div class="container text-start">
       <div class="row g-4 justify-content-between">
         <div class="col-md-4">
-          <span class="fs-4 fw-bold text-white"><img src="assets/images/drone_logo.png" alt="AeroGlow Logo"
+          <span class="fs-4 fw-bold text-white"><img src="assets/images/logo.png" alt="AeroGlow Logo"
               class="me-2 footer-logo-img">AERO<span class="text-info">GLOW</span></span>
           <p class="text-secondary mt-2">Transforming Night Skies Into Unforgettable Experiences. Fully certified FAA
             Part 107 operations.</p>
@@ -219,32 +231,33 @@
       const rangeInput = document.getElementById('calcDrones');
       const valLabel = document.getElementById('dronesValue');
       const totalLabel = document.getElementById('calcTotal');
-      
+
       const optMusic = document.getElementById('optMusic');
       const optLogo = document.getElementById('optCustomLogo');
       const optPyro = document.getElementById('optPyro');
-      
+
       function calculate() {
         const droneCount = parseInt(rangeInput.value);
         valLabel.textContent = `${droneCount} Drones`;
-        
+
         // Base drone cost ($100 per drone, plus standard operations offset)
         let baseCost = droneCount * 100 + 5000;
-        
+
         if (optMusic.checked) baseCost += 2000;
         if (optLogo.checked) baseCost += 3000;
         if (optPyro.checked) baseCost += 5000;
-        
+
         totalLabel.textContent = `$${baseCost.toLocaleString()}`;
       }
-      
+
       rangeInput.addEventListener('input', calculate);
       optMusic.addEventListener('change', calculate);
       optLogo.addEventListener('change', calculate);
       optPyro.addEventListener('change', calculate);
-      
+
       calculate();
     });
   </script>
 </body>
+
 </html>
